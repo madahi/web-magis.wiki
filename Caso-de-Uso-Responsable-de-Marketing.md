@@ -1,1 +1,1 @@
-![](https://ibb.co/gZB5fb)
+![](https://preview.ibb.co/n6yU6G/Caso_de_Uso_Responsable_de_Marketing.jpg)
