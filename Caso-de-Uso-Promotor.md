@@ -1,0 +1,1 @@
+https://image.ibb.co/fUbtYw/Caso_de_Uso_Promotor.jpg
