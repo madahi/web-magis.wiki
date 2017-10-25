@@ -1,0 +1,1 @@
+https://preview.ibb.co/jUPHFm/Registro_de_promotores.png
