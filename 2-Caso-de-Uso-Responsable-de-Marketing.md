@@ -1,0 +1,2 @@
+para el responsable de marketink no se debe programar nada por que es el encargado de administrar el wordpress y entra por el backen del wordpress.
+https://preview.ibb.co/bVsZT6/Casos_de_Uso_Responsable_de_Marketing.png
