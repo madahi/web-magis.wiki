@@ -1,1 +1,1 @@
-![](https://preview.ibb.co/cUprLb/Caso_de_Uso_Secretaria.jpg)
+https://image.ibb.co/h8qM86/Casos_de_Uso_Secretaria.png
