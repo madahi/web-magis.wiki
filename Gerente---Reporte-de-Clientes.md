@@ -1,0 +1,1 @@
+https://preview.ibb.co/fyZHFm/Reporte_de_cliente.png
