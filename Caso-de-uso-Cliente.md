@@ -1,1 +1,1 @@
-![](https://image.ibb.co/j4sYYw/Caso_de_Uso_Cliente.jpg)
+https://image.ibb.co/i6UsFm/Casos_de_Uso_Cliente.png
