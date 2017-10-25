@@ -1,0 +1,1 @@
+https://preview.ibb.co/cfRuT6/reporte_de_ventas_de_bienes_inmuebles.png
