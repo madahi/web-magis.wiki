@@ -1,0 +1,1 @@
+https://preview.ibb.co/iHsR86/reporte_de_bienes_inmuebles.png
